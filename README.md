@@ -8,6 +8,9 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+
+[![GitHub stars](https://img.shields.io/github/stars/SujanPurkait/Tools?style=for-the-badge&logo=github)](https://github.com/SujanPurkait/Tools/stargazers) [![GitHub forks](https://img.shields.io/github/forks/SujanPurkait/Tools?style=for-the-badge&logo=github)](https://github.com/SujanPurkait/Tools/fork)
+
 </div>
 
 ---
@@ -44,7 +47,18 @@ Tools/
 └── README.md
 ```
 
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+Feel free to check the [issues page](https://github.com/SujanPurkait/Tools/issues) or open a pull request.
+
+## ⭐ Support
+
+If this project helped you, consider giving it a star ⭐ — it helps others discover it and motivates further development.
+
 ## 👨‍💻 Author
 
 **Sujan Purkait** — IT Engineer, Diamond Harbour, India
-📧 sujanpurkait@yahoo.com · 🌐 [github.com/SujanPurkait](https://github.com/SujanPurkait)
+📧 sujanpurkait@yahoo.com · 🌐 [sujanpurkait.github.io](https://sujanpurkait.github.io/) · 💻 [github.com/SujanPurkait](https://github.com/SujanPurkait)
